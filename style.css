@@ -149,4 +149,17 @@ a:hover{
     color: #ffff;
 }
 
-.searchbar
+.search-bar{
+    background:  rgba(255, 255, 255, 0.15);
+    border: 1px solid #404040;
+    border-radius: 20px;
+    padding: 8px 16px;
+    color: #e0e0e0;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.search-bar:focus{
+     background:  rgba(255, 255, 255, 0.15);
+     border-color: #64ffda;
+}
