@@ -163,3 +163,352 @@ a:hover{
      background:  rgba(255, 255, 255, 0.15);
      border-color: #64ffda;
 }
+
+subtitle-contact {
+    text-align: center;
+    color: #b0b0b0;
+    font-size: 16px;
+    margin-top: -10px;
+    margin-bottom: 40px;
+}
+
+/* ========================================
+   CONTAINER UTAMA - 2 KOLOM
+   ======================================== */
+
+.contact-container {
+    display: flex;              /* Aktifkan flexbox untuk 2 kolom */
+    gap: 40px;                  /* Jarak antar kolom */
+    max-width: 1200px;          /* Lebar maksimal container */
+    margin: 0 auto;             /* Tengahkan container */
+    padding: 20px;
+    margin-top: 100px;
+}
+
+/* Responsive: Jadi 1 kolom di layar kecil */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;  /* Ubah jadi vertikal */
+        gap: 30px;
+    }
+}
+
+/* ========================================
+   KOLOM KIRI - FORM
+   ======================================== */
+
+.contact-form {
+    flex: 1;                    /* Ambil 1 bagian dari space */
+    background: linear-gradient(135deg, #2d2d2d 0%, #3d3d3d 100%);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #404040;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.contact-form:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(100, 255, 218, 0.1);
+}
+
+/* Judul di kolom form */
+.contact-form h2 {
+    color: #64ffda;
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* ========================================
+   FORM GROUP - Wrapper untuk setiap input
+   ======================================== */
+
+.form-group {
+    margin-bottom: 25px;        /* Jarak antar form group */
+}
+
+/* Label Styling */
+.form-group label {
+    display: block;             /* Label di atas input */
+    color: #e0e0e0;
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* ========================================
+   INPUT & TEXTAREA STYLING
+   ======================================== */
+
+.form-group input,
+.form-group textarea {
+    /* UKURAN */
+    width: 100%;
+    padding: 12px 16px;
+    
+    /* BACKGROUND & BORDER */
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px solid #404040;
+    border-radius: 8px;
+    
+    /* TEXT */
+    color: #e0e0e0;
+    font-size: 14px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    
+    /* INTERAKSI */
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+/* Textarea khusus */
+.form-group textarea {
+    resize: vertical;           /* Hanya bisa resize vertikal */
+    min-height: 120px;
+}
+
+/* HOVER Effect */
+.form-group input:hover,
+.form-group textarea:hover {
+    border-color: #505050;
+    background: rgba(255, 255, 255, 0.07);
+}
+
+/* FOCUS Effect (saat diklik/diketik) */
+.form-group input:focus,
+.form-group textarea:focus {
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #64ffda;
+    box-shadow: 0 0 15px rgba(100, 255, 218, 0.2);
+}
+
+/* Placeholder Styling */
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #808080;
+    opacity: 1;
+}
+
+/* ========================================
+   BUTTON SUBMIT
+   ======================================== */
+
+.btn-submit {
+    /* UKURAN */
+    width: 100%;
+    padding: 14px;
+    margin-top: 10px;
+    
+    /* BACKGROUND & BORDER */
+    background: linear-gradient(135deg, #64ffda 0%, #5ce0c6 100%);
+    border: none;
+    border-radius: 8px;
+    
+    /* TEXT */
+    color: #121212;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    
+    /* INTERAKSI */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(100, 255, 218, 0.3);
+}
+
+.btn-submit:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(100, 255, 218, 0.5);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+    box-shadow: 0 4px 15px rgba(100, 255, 218, 0.3);
+}
+
+/* ========================================
+   KOLOM KANAN - CONTACT INFO
+   ======================================== */
+
+.contact-info {
+    flex: 1;
+    background: linear-gradient(135deg, #2d2d2d 0%, #3d3d3d 100%);
+    padding: 40px;
+    border-radius: 15px;
+    border: 1px solid #404040;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.contact-info:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 40px rgba(100, 255, 218, 0.1);
+}
+
+/* Judul di kolom info */
+.contact-info h2 {
+    color: #64ffda;
+    font-size: 24px;
+    margin-bottom: 30px;
+    font-weight: 700;
+}
+
+/* ========================================
+   INFO ITEM (Email, Phone, Address)
+   ======================================== */
+
+.info-item {
+    display: flex;              /* Icon di kiri, text di kanan */
+    gap: 20px;                  /* Jarak icon ke text */
+    margin-bottom: 25px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.03);
+    border-radius: 10px;
+    border: 1px solid rgba(100, 255, 218, 0.1);
+    transition: all 0.3s ease;
+}
+
+.info-item:hover {
+    background: rgba(255, 255, 255, 0.05);
+    border-color: rgba(100, 255, 218, 0.3);
+    transform: translateX(5px);
+}
+
+/* Icon di info item */
+.info-icon {
+    font-size: 32px;
+    min-width: 40px;            /* Lebar minimal supaya tidak menyusut */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Text di info item */
+.info-text h3 {
+    color: #64ffda;
+    font-size: 16px;
+    margin: 0 0 5px 0;
+    font-weight: 600;
+}
+
+.info-text p {
+    color: #b0b0b0;
+    font-size: 14px;
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* ========================================
+   SOCIAL MEDIA SECTION
+   ======================================== */
+
+.social-section {
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #404040;
+}
+
+.social-section h3 {
+    color: #64ffda;
+    font-size: 18px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+/* Social Links Container */
+.social-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* Social Link Button */
+.social-link {
+    padding: 10px 20px;
+    background: rgba(100, 255, 218, 0.1);
+    border: 1px solid #64ffda;
+    border-radius: 8px;
+    color: #64ffda;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.social-link:hover {
+    background: #64ffda;
+    color: #121212;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(100, 255, 218, 0.3);
+}
+
+/* ========================================
+   ANIMASI FADE IN (Opsional)
+   ======================================== */
+
+.contact-form,
+.contact-info {
+    opacity: 0;
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+.contact-info {
+    animation-delay: 0.2s;      /* Info muncul sedikit lebih lambat */
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+   ======================================== */
+
+/* Tablet (768px ke bawah) */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+        margin-top: 80px;
+    }
+    
+    .contact-form,
+    .contact-info {
+        padding: 30px;
+    }
+    
+    .contact-form h2,
+    .contact-info h2 {
+        font-size: 20px;
+    }
+}
+
+/* Mobile (480px ke bawah) */
+@media (max-width: 480px) {
+    .contact-form,
+    .contact-info {
+        padding: 20px;
+    }
+    
+    .btn-submit {
+        padding: 12px;
+        font-size: 14px;
+    }
+    
+    .info-item {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+    
+    .info-icon {
+        font-size: 28px;
+    }
+}
